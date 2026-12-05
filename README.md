@@ -3,7 +3,7 @@
 
 I'm a 3rd-year Computer Engineering student focused on **Backend Development and Software Engineering**.
 
-Currently strengthening my skills in the .NET ecosystem through hands-on projects and continuous learning.
+Currently strengthening my skills in the .NET ecosystem.
 
 ### Technologies
 
